@@ -256,7 +256,7 @@ Solicite um certificado **para o seu domínio** via **AWS Certificate Manager**.
 ---
 
 ### 9️⃣ Criar Service
-**Nome:** `proj-cicd-sv`  
+**Nome:** `proj-cicd-td-service-7o7b8ht9`  
 **Configurações:**
 - Cluster: `proj-cicd-cluster`
 - Task Definition: `proj-cicd-td`
