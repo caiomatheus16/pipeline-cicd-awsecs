@@ -100,7 +100,7 @@ Clone Meu repositório:
 cd /caminho/do/seu/diretorio
 
 # O comando 'clone' irá criar uma pasta com o nome do repositório
-git clone https://github.com/brunocco/proj-cicd-papiline.git
+git clone git@github.com:caiomatheus16/pipeline-cicd-awsecs.git
 
 # Entre na nova pasta (a cópia local do repositório)
 cd NOME_DO_REPOSITÓRIO
@@ -384,8 +384,8 @@ Com este projeto foi possível:
 
 ---
 
-📌 **Autor:** *Bruno Cesar*  
-🗓️ *Outubro/2025*  
-📧 *bruno_cco@hotmail.com*
-🔗 **LinkedIn:** *[[Acesse aqui](https://www.linkedin.com/in/bruno-cesar-704265223/)]*
-✍️ **Medium:** *[[Acesse aqui](https://medium.com/@brunosherlocked)]*
+📌 **Autor:** *Caio Matheus*  
+🗓️ *Fevereiro/2026*  
+📧 *caiomleao16@gmail.com*
+🔗 **LinkedIn:** *[[Acesse aqui](https://www.linkedin.com/in/caio-matheus-cloud/)]*
+
